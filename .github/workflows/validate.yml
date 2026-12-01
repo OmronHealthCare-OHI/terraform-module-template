@@ -108,7 +108,7 @@ jobs:
       # changes the content itself (a new column, say) still fails here, once,
       # until the block is regenerated.
       - name: Setup terraform-docs
-        uses: jaxxstorm/action-install-gh-release@v3.0.0
+        uses: jaxxstorm/action-install-gh-release@v4.0.0
         with:
           repo: terraform-docs/terraform-docs
           tag: latest
