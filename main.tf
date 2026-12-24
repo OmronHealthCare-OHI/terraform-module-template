@@ -19,7 +19,7 @@
 # worked example.
 
 module "label" {
-  source = "github.com/OmronHealthCare-OHI/terraform-null-label?ref=1.0.0"
+  source = "github.com/OmronHealthCare-OHI/terraform-null-label?ref=1.1"
 
   context = var.context
   name    = var.name
