@@ -5,7 +5,7 @@ terraform {
 # The caller owns the label: it states where it deploys and where it sits in the
 # ohi:* hierarchy, and hands the resolved context to every module it calls.
 module "label" {
-  source = "github.com/OmronHealthCare-OHI/terraform-null-label?ref=1.0.0"
+  source = "github.com/OmronHealthCare-OHI/terraform-null-label?ref=1.1.1"
 
   namespace  = "vlt"
   region     = "us"
@@ -40,7 +40,7 @@ module "example" {
 # Chaining: a child label inherits the module's hierarchy and sets its own leaf
 # name, so sibling resources stay under one namespace/application.
 module "child_label" {
-  source = "github.com/OmronHealthCare-OHI/terraform-null-label?ref=1.0.0"
+  source = "github.com/OmronHealthCare-OHI/terraform-null-label?ref=1.1.1"
 
   context = module.example.label_context
   name    = "child"
