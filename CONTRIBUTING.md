@@ -35,9 +35,9 @@ still break, so prefer exact pins until `1.0.0`.
    moving `major` / `minor` / `latest` tags follow automatically.
 
 A release runs the workflows of its own commit, not those on `main`. Before you
-release a fix branched from an older version, check that its `release.yml` and
-`promote-release.yml` match `main`, and copy them over if they don't. An outdated
-copy can take over tags that newer versions hold.
+release a fix branched from an older version, copy the whole `.github/workflows`
+folder from `main` if it differs. An outdated copy can take over tags that newer
+versions hold.
 
 The notes and the version come from the shared base in
 [OmronHealthCare-OHI/.github](https://github.com/OmronHealthCare-OHI/.github#release-notes),
